@@ -7,8 +7,6 @@
 #include "utils.h"
 
 #include <QtGlobal>
-#include <QDir>
-#include <QGuiApplication>
 
 namespace {
 

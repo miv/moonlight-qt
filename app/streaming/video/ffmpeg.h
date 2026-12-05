@@ -1,8 +1,10 @@
 #pragma once
 
 #include <functional>
+#include <QByteArray>
 #include <QMutex>
 #include <QQueue>
+#include <QSet>
 #include <set>
 
 #include "../bandwidth.h"
